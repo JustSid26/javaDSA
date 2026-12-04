@@ -3,7 +3,7 @@ package Graph;
 import java.util.LinkedList;
 import java.util.Queue;
 import java.util.*;
-import Arrays.stockPrice;
+
 
 public class Graph {
     private int numVertices; //this is the size of the array
@@ -46,7 +46,7 @@ public class Graph {
         boolean[] visited = new boolean[numVertices];
         DFSUtil(startVertex, visited);
     }
-    public void DFSUtil(int vertex, int boolean[] visited){
+    public void DFSUtil(int vertex, boolean[] visited){
         visited[vertex] = true;
         System.out.println(vertex + " ");
         for(int neighbor: adjacencyList[vertex]){

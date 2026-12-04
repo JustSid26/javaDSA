@@ -34,8 +34,8 @@ public class SegmentTree {
     }
 
     public static void main(String[] args) {
-        int arr[] = {10, 12, 15, 8, 1, 5, 7};
+        int arr[] = {-2, 0, 3, -5, 2, -1};
         SegmentTree st = new SegmentTree(arr);
-        System.out.println(st.query(3, 6));
+        System.out.println(st.query(0, 2));
     }
 }
