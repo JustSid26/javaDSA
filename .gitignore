@@ -1,0 +1,6 @@
+# Compiled classes go to bin/ (see .vscode/settings.json)
+bin/
+*.class
+
+# macOS
+.DS_Store
